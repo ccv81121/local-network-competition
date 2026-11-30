@@ -1,0 +1,18 @@
+{
+  "challenge_clean": true,
+  "challenge_features_present": false,
+  "challenge_labels_present": false,
+  "cv_folds": 5,
+  "cv_group": "parent_formula",
+  "feature_count": 109,
+  "formula_feature_count": 109,
+  "formula_feature_source": "FEATURE_PIPELINE_COMPLETE_CLEAN_POOL",
+  "fresh_feature_source": "TOPOLOGY_NATIVE_FRESH_PHYSICAL_PRIMITIVES",
+  "grouped_oof": true,
+  "guarded_projection": true,
+  "rf_features_for_symbolic_regression": false,
+  "rows": 85,
+  "seed": 56,
+  "source_feature_count": 182,
+  "topology": "DP"
+}

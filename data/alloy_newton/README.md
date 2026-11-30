@@ -1,0 +1,5 @@
+# Second Newton step and enrichment factor for the alloy intervals
+
+Modified Newton step for the two switching steps S<sub>5</sub>→S<sub>6</sub> and S<sub>11</sub>→S<sub>12</sub> of the Sc→Sb path, which gives the margin changes of 11.5 and 31.3 meV in Supplementary Note 6, and the enrichment factors of the two substitution rows of Supplementary Table 1 (Supplementary Note 3). It extends `alloy_leverage` for the same intervals. Part A takes one chord (Newton) step with the same Hessian: r₁ = F<sub>aff</sub> + u<sub>pred</sub>, f₁ = DFT force at r₁, u₂ = H⁺Qf₁, r₂ = r₁ + u₂; readout and force statics at r₂. Part B computes, without new calculations, the bond-preserving share of the drive, of u<sub>pred</sub> and of u<sub>act</sub> and the enrichment factors ε = share(u)/share(drive), with the definitions of `bending_enrichment/enrichment_all.py`. Part A needs cluster calculations that are not deposited; part B reads the stored results.
+
+- `newton_result.json` (part A, `newton_chord_step.py prepare|stage2|eval`) and `eps_result.json` (part B, `enrichment_factor.py`); summary tables in `result.md`.

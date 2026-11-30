@@ -1,0 +1,8 @@
+# Electronic read-outs on the ordered x = 0.5 spinel and MgSc<sub>2</sub>Se<sub>4</sub>
+
+Four-state read-outs and symmetric-sector force balance for the ordered x = 0.5 spinel (`k08`) and for MgSc<sub>2</sub>Se<sub>4</sub>, with the enrichment of the predicted response and the functional tests of `index_and_functional.md`: the x = 0.5 and perovskite rows of Fig. 4d and Supplementary Table 3b, and the r²SCAN test of Supplementary Note 5. The exact local–network split of the 5-GPa conduction margin (Fig. 4b) is in `../spinel_wannier_soc/`.
+
+- `sector_force_balance/spinel_k08/p0_p5/`: symmetric-sector force balance (`../bending_enrichment/sector_force_balance_analyze.py` → `force_balance_sym.json`, `geometry.json`, `meta.json`, `poscar_pred`) and four-state inputs with `fourstate/phi.json` (`phi_readout.py`; Γ-centred 6×6×6, Γ against (0,0,½)): φ = 0.0082, ΔΛ_C bending +0.06 / complementary −7.82 / total −7.66 meV, state energies +0.53 (10) and −110.24 meV (01) per cell.
+- `sector_force_balance/mg_sc2_se4/p4_p5/`: the same for MgSc<sub>2</sub>Se<sub>4</sub>, where the bond-preserving share vanishes by symmetry (1.1E-27), with its force constants (`S.npy`, `Hs.npy`, `hessian/*/forces.npy`). The k08 force constants are in `../bending_enrichment/sector_force_balance/spinel_k08/p0_p5/`.
+- `relaxations/spinel_k08/`, `relaxations/mg_sc2_se4/`: relaxations at 0, 4 and 5 GPa (start structure `poscar_init`). `index_and_functional.md`: enrichment ρ of the predicted response of each system, electronic partition and r<sup>2</sup>SCAN tests across systems.
+- Not included: Wannier90 mmn/amn/chk/hr/u files, CHGCAR, POTCAR, DOSCAR, PROCAR and large vasprun files.

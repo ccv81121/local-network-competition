@@ -1,0 +1,7 @@
+Residual-force sensitivity of the corner-sharing perovskites (full force-constant matrix H.npy, pseudo-inverse without translations; run on the cluster; method of residual_force_sensitivity.py):
+CaTiO3 |u|=0.0445 |du|=0.0013 ratio=0.028 min eig 0.415
+CaSnO3 |u|=0.0473 |du|=0.0011 ratio=0.024 min eig 0.942
+du = H+ r(5-GPa final) - H+ r(0-GPa final).
+Relaxations of the x = 0.75 spinel: a continuation of the 5-GPa relaxation (IBRION=2 POTIM=0.5 ISMEAR=0; not deposited) stayed at the force noise floor, Fmax 0.005-0.012 eV/A (E about -239.5 eV, V about 1440 A^3), and did not reach 1e-3 eV/A; the tight 0- and 5-GPa relaxations are the ones used.
+The 4- and 5-GPa endpoints of the earlier pressure set, relaxed to forces below 0.02 eV/A, have max |F| 0.0136 and 0.0148 eV/A.
+CaSnO3 r2SCAN 0-GPa relaxation: Fmax 0.0021 after 200 ionic steps of the third continuation and 0.0032 after the fourth; the structure is used as converged.

@@ -1,0 +1,47 @@
+{
+  "candidate_directions": 168,
+  "ablation_rows": 2016,
+  "selected_directions": 45,
+  "rejected": {
+    "missing_or_nonfinite_endpoint_splitting": 70,
+    "endpoint_identity_changed": 53
+  },
+  "selected_tasks": 13,
+  "mixed_tasks": 8,
+  "non_Gamma_reference_task_edges": [
+    [
+      "DP_Ba_Infixed_Ta_to_Nb_O6_k02",
+      "CBM"
+    ],
+    [
+      "DP_Ba_Sc_to_In_Tafixed_O6_k02",
+      "CBM"
+    ],
+    [
+      "MC_PV_K_Nb_to_Ta_O3_k04_01_M_dominant",
+      "VBM"
+    ],
+    [
+      "MC_PV_La_Al_to_Sc_O3_k04_01_M_dominant",
+      "VBM"
+    ],
+    [
+      "P_mp-14307_Sb_k12_10GPa",
+      "CBM"
+    ],
+    [
+      "P_mp-14307_Sb_k12_10GPa",
+      "VBM"
+    ],
+    [
+      "mp-1104726_Zr_k08",
+      "CBM"
+    ],
+    [
+      "mp-1104726_Zr_k08",
+      "VBM"
+    ]
+  ],
+  "max_abs_chi_replay_error_eV": 0.0,
+  "minimum_abs_any_chi_component_meV": 5.592938523744767e-05
+}

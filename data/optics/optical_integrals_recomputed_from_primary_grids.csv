@@ -1,0 +1,9 @@
+dataset,comparison,pair_id,metric,window_min_eV,window_max_eV,grid_rows,baseline_integral,comparison_integral,relative_change_percent,integration
+pressure MgSc0.5Sb1.5Se4,c005: 2 GPa to 5 GPa,pressure_conduction,absorption,0,0.29999999999999999,20,1660.9851699212147,1983.8066920002202,19.435545116535735,trapezoid over common relative_energy_eV grid including endpoints
+pressure MgSc0.5Sb1.5Se4,c005: 2 GPa to 5 GPa,pressure_conduction,eps2,0,0.29999999999999999,20,0.10428746660323258,0.12433021081818109,19.218746861693582,trapezoid over common relative_energy_eV grid including endpoints
+pressure MgSc0.5Sb1.5Se4,c010: 2 GPa to 5 GPa,pressure_conduction,absorption,0,0.29999999999999999,11,3182.3979545395882,3624.7496956037171,13.89995052105688,trapezoid over common relative_energy_eV grid including endpoints
+pressure MgSc0.5Sb1.5Se4,c010: 2 GPa to 5 GPa,pressure_conduction,eps2,0,0.29999999999999999,11,0.20050657620100842,0.22747280262839842,13.449048374531248,trapezoid over common relative_energy_eV grid including endpoints
+BaSnTi optical,BaSnTi x=0.25: qV/G to G/G,fixed_chemistry_qVG_to_GG,absorption,0,0.29999999999999999,15,1066.8382703648208,982.39019781877323,-7.9157333301484663,trapezoid over common relative_energy_eV grid including endpoints
+BaSnTi optical,BaSnTi x=0.25: qV/G to G/G,fixed_chemistry_qVG_to_GG,eps2,0,0.29999999999999999,15,0.024503353507017506,0.024042432291435996,-1.8810536094559738,trapezoid over common relative_energy_eV grid including endpoints
+BaSnTi optical,BaSnTi x=0.25 qV/G to x=0.50 G/qC,same_separated_qVG_to_GqC,absorption,0,0.29999999999999999,13,1067.8050753980608,2893.7952688465357,171.00407513681978,trapezoid over common relative_energy_eV grid including endpoints
+BaSnTi optical,BaSnTi x=0.25 qV/G to x=0.50 G/qC,same_separated_qVG_to_GqC,eps2,0,0.29999999999999999,13,0.02452427296715699,0.056173306173499984,129.05187137954104,trapezoid over common relative_energy_eV grid including endpoints
